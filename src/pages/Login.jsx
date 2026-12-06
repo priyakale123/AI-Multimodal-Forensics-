@@ -65,12 +65,18 @@ export default function Login() {
         setLoading(true);
     setTimeout(() => {
       setLoading(false);
-      if (password === DEMO_PASSWORD) {
-        setSuccess(true);
-        setTimeout(() => navigate("/dashboard"), 700);
-      } else {
-        fail("Invalid email or password. Check your details and try again.");
-      }
+    
+if (password === DEMO_PASSWORD) {
+  setSuccess(true);
+
+  // Save the logged-in user's email
+  localStorage.setItem("userEmail", email.trim());
+
+  setTimeout(() => navigate("/dashboard"), 700);
+} else {
+  fail("Invalid email or password. Check your details and try again.");
+}
+   
     }, 900);
   };
 

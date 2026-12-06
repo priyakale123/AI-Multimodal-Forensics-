@@ -33,11 +33,11 @@ body {
 }
 
 [data-theme="dark"] {
-  --page-bg: #0b1220;
-  --card-bg: #111a2e;
-  --text: #e6edf8;
-  --text-muted: #93a3bf;
-  --border: #24324d;
+  --page-bg: #061233;
+  --card-bg: #0a2158;
+  --text: #e8efff;
+  --text-muted: #a9b9de;
+  --border: #1f4296;
   --danger: #fda29b;
   --danger-bg: #3a1a1a;
   --danger-border: #7a2e2e;
